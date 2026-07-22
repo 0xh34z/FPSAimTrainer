@@ -1,0 +1,284 @@
+{
+	"booleanSettings":
+	{
+		"EBooleanSettingId::AutoHideHealthbar": true,
+		"EBooleanSettingId::ChangeEnemyColorOnHit": false,
+		"EBooleanSettingId::ChangeEnemyColorOnLookAt": false,
+		"EBooleanSettingId::DeathCamSpin": false,
+		"EBooleanSettingId::DisableSeasonalContent": false,
+		"EBooleanSettingId::DisableSpawnSoundInPlayerFOV": true,
+		"EBooleanSettingId::DiscordRichPresence": true,
+		"EBooleanSettingId::EnableSeasonalContent": false,
+		"EBooleanSettingId::EnemyAttacksColoredByBody": false,
+		"EBooleanSettingId::FloatingCombatText": false,
+		"EBooleanSettingId::HideGibs": true,
+		"EBooleanSettingId::HideGun": false,
+		"EBooleanSettingId::HumanoidFootstepsOnly": true,
+		"EBooleanSettingId::LatencyFlashIndicator": false,
+		"EBooleanSettingId::LeaderboardFriendsOnly": false,
+		"EBooleanSettingId::LeaderboardGlobalDontSubmit": false,
+		"EBooleanSettingId::LeaderboardHideInvalidScores": true,
+		"EBooleanSettingId::OneFrameThreadLag": false,
+		"EBooleanSettingId::OverrideAllNewMapMaterials": false,
+		"EBooleanSettingId::OverrideEnemyBodyColor": true,
+		"EBooleanSettingId::OverrideEnemyHeadColor": true,
+		"EBooleanSettingId::OverrideMBSChangeNowSound": false,
+		"EBooleanSettingId::OverrideTeamBodyColor": true,
+		"EBooleanSettingId::OverrideTeamHeadColor": true,
+		"EBooleanSettingId::PauseOnLossOfFocus": true,
+		"EBooleanSettingId::PredictEnemy": false,
+		"EBooleanSettingId::SaveStatistics": true,
+		"EBooleanSettingId::ShowBotProfileOnHealthbar": true,
+		"EBooleanSettingId::ShowHealthBars": true,
+		"EBooleanSettingId::ShowInfoBars": false,
+		"EBooleanSettingId::ShowSessionBestOnHighScoreBar": false,
+		"EBooleanSettingId::ShowSunInSkybox": true,
+		"EBooleanSettingId::ShowVersionDuringGameplay": true,
+		"EBooleanSettingId::SkipPlaylistChallengeResults": false,
+		"EBooleanSettingId::SolidSkyColor": false,
+		"EBooleanSettingId::SolidTextureSkyColor": false,
+		"EBooleanSettingId::TeamAttacksColoredByBody": false,
+		"EBooleanSettingId::TextureStreaming": true,
+		"EBooleanSettingId::TiledReflections": false,
+		"EBooleanSettingId::ToggleADS": false,
+		"EBooleanSettingId::UseMeshInstancesInKmc": false,
+		"EBooleanSettingId::YInvert": false
+	},
+	"integerSettings":
+	{
+		"EIntegerSettingId::Anisotropy": 0,
+		"EIntegerSettingId::AntiAliasing": 0,
+		"EIntegerSettingId::AntiAliasingQuality": 3,
+		"EIntegerSettingId::ChallengeHistogramStats": 3,
+		"EIntegerSettingId::ChallengeResultsDefaultTab": 0,
+		"EIntegerSettingId::ChallengeResultsLastUsedTab": 1,
+		"EIntegerSettingId::CloudCover": 3,
+		"EIntegerSettingId::DPI": 1600,
+		"EIntegerSettingId::Effects": 0,
+		"EIntegerSettingId::FILMSCustomAspectX": 16,
+		"EIntegerSettingId::FILMSCustomAspectY": 9,
+		"EIntegerSettingId::FloorMat": 43,
+		"EIntegerSettingId::FOVScalarTargetEnum": 11,
+		"EIntegerSettingId::HiddenUiElementsMask": 252671,
+		"EIntegerSettingId::InputLagFrameCount": 0,
+		"EIntegerSettingId::LastAcceptedExperimentsAgreement": 0,
+		"EIntegerSettingId::LowLatencyMode": 1,
+		"EIntegerSettingId::PersistentPlayType": 0,
+		"EIntegerSettingId::PitchHitModifier": 0,
+		"EIntegerSettingId::PostProcessing": 0,
+		"EIntegerSettingId::SceneColorFormat": 0,
+		"EIntegerSettingId::ScoreGraphHistoryLength": 20,
+		"EIntegerSettingId::SensitivityScaleTargetEnum": 13,
+		"EIntegerSettingId::SessionStatsMode": 3,
+		"EIntegerSettingId::Shadows": 0,
+		"EIntegerSettingId::SkyPreset": 1,
+		"EIntegerSettingId::StatsExportLevel": 1,
+		"EIntegerSettingId::WallMat": 43
+	},
+	"floatSettings":
+	{
+		"EFloatSettingId::BarSize": 0.80000001192092896,
+		"EFloatSettingId::BaseIncrement": 0,
+		"EFloatSettingId::CacheDuration": 999,
+		"EFloatSettingId::CeilingFullBright": 0,
+		"EFloatSettingId::CeilingMetallic": 1,
+		"EFloatSettingId::CeilingRoughness": 1,
+		"EFloatSettingId::CeilingTextureScale": 1,
+		"EFloatSettingId::CountDownBeforeChallengeStart": 0,
+		"EFloatSettingId::CritPitch": 1,
+		"EFloatSettingId::CritVolume": 1,
+		"EFloatSettingId::CustomFOVYawMult": 0,
+		"EFloatSettingId::CustomYaw": 0,
+		"EFloatSettingId::DecalTime": 0,
+		"EFloatSettingId::EnemyFullBright": 0.62000000476837158,
+		"EFloatSettingId::EnemyGlowUpBody": 1,
+		"EFloatSettingId::EnemyGlowUpBodyOnHit": 1,
+		"EFloatSettingId::EnemyGlowUpBodyOnLookAt": 1,
+		"EFloatSettingId::EnemyGlowUpHead": 1,
+		"EFloatSettingId::EnemyGlowUpHeadOnHit": 1,
+		"EFloatSettingId::EnemyGlowUpHeadOnLookAt": 1,
+		"EFloatSettingId::EnemyMetalic": 1,
+		"EFloatSettingId::EnemyOutlineGlow": 0,
+		"EFloatSettingId::EnemyOutlineWidth": 0,
+		"EFloatSettingId::EnemyPitch": 1,
+		"EFloatSettingId::EnemyRoughness": 0.61000001430511475,
+		"EFloatSettingId::EnemyVolume": 1,
+		"EFloatSettingId::FloorFullBright": 0,
+		"EFloatSettingId::FloorMetallic": 1,
+		"EFloatSettingId::FloorRoughness": 1,
+		"EFloatSettingId::FloorTextureScale": 1,
+		"EFloatSettingId::FootstepVolume": 1,
+		"EFloatSettingId::FOV": 103,
+		"EFloatSettingId::Gamma": 2.2000000476837158,
+		"EFloatSettingId::HighScoreFadeout": 100,
+		"EFloatSettingId::HitPitch": 1,
+		"EFloatSettingId::HitVolume": 1,
+		"EFloatSettingId::MasterVolume": 0.60000002384185791,
+		"EFloatSettingId::MaxFPS": 540,
+		"EFloatSettingId::MenuMaxFPS": 240,
+		"EFloatSettingId::MiscVolume": 1,
+		"EFloatSettingId::MissVolume": 1,
+		"EFloatSettingId::MusicVolume": 0,
+		"EFloatSettingId::OnHitColorFadeIn": 0.039999999105930328,
+		"EFloatSettingId::OnHitColorFadeOut": 0.039999999105930328,
+		"EFloatSettingId::OnLookAtColorFadeIn": 0,
+		"EFloatSettingId::OnLookAtColorFadeOut": 0,
+		"EFloatSettingId::PlayerPitch": 1,
+		"EFloatSettingId::PlayerVolume": 1,
+		"EFloatSettingId::ProjectileMarkerScale": 1,
+		"EFloatSettingId::RampFullBright": 0.20999999344348907,
+		"EFloatSettingId::RampMetallic": 1,
+		"EFloatSettingId::RampRoughness": 1,
+		"EFloatSettingId::RampTextureScale": 1,
+		"EFloatSettingId::ReplayDuration": 60,
+		"EFloatSettingId::ResolutionScale": 100,
+		"EFloatSettingId::SFXVolume": 1,
+		"EFloatSettingId::TeamFullBright": 0,
+		"EFloatSettingId::TeamGlowUpBody": 1,
+		"EFloatSettingId::TeamGlowUpHead": 1,
+		"EFloatSettingId::TeammatePitch": 1,
+		"EFloatSettingId::TeammateVolume": 1,
+		"EFloatSettingId::TeamMetallic": 0.10000000149011612,
+		"EFloatSettingId::TeamRoughness": 0,
+		"EFloatSettingId::UIAnimationSpeed": 1,
+		"EFloatSettingId::WallFullBright": 0.20999999344348907,
+		"EFloatSettingId::WallMetallic": 1,
+		"EFloatSettingId::WallRoughness": 1,
+		"EFloatSettingId::WallTextureScale": 1,
+		"EFloatSettingId::XSens": 0.15000000596046448,
+		"EFloatSettingId::YSens": 0.15000000596046448
+	},
+	"stringSettings":
+	{
+		"EStringSettingId::BoundingBoxStyle": "Default",
+		"EStringSettingId::CeilingMaterial": "WHITE WOOD BOARD",
+		"EStringSettingId::CurrentThemeName": "unsavedThemeChanges",
+		"EStringSettingId::FILMSCustomFOV": "hML",
+		"EStringSettingId::FloorMaterial": "WHITE WOOD BOARD",
+		"EStringSettingId::FOVScaleString": "Valorant",
+		"EStringSettingId::KillConfirmedSound": "killConfirmed06",
+		"EStringSettingId::LocalScenarioSortType": "EASIEST",
+		"EStringSettingId::MBSBadSound": "None",
+		"EStringSettingId::MBSChangeNowSound": "spawn05",
+		"EStringSettingId::MBSGoodSound": "None",
+		"EStringSettingId::MBSOkaySound": "None",
+		"EStringSettingId::OnlineScenarioSortType": "HIGHEST RATED",
+		"EStringSettingId::PlaylistSortType": "TITLE (A-Z)",
+		"EStringSettingId::RampMaterial": "WHITE WOOD BOARD",
+		"EStringSettingId::SensScaleString": "Valorant",
+		"EStringSettingId::SpawnSound": "spawn07",
+		"EStringSettingId::StartupMode": "sandbox",
+		"EStringSettingId::WallMaterial": "WHITE WOOD BOARD"
+	},
+	"vectorSettings":
+	{
+		"EVectorSettingId::CeilingColor":
+		{
+			"x": 0.038204371929168701,
+			"y": 0.038204371929168701,
+			"z": 0.038204371929168701
+		},
+		"EVectorSettingId::EnemyBodyColor":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 0
+		},
+		"EVectorSettingId::EnemyBodyColorOnHit":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 1
+		},
+		"EVectorSettingId::EnemyBodyColorOnLookAt":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 0
+		},
+		"EVectorSettingId::EnemyHeadColor":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 0
+		},
+		"EVectorSettingId::EnemyHeadColorOnHit":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 1
+		},
+		"EVectorSettingId::EnemyHeadColorOnLookAt":
+		{
+			"x": 1,
+			"y": 1,
+			"z": 0
+		},
+		"EVectorSettingId::EnemyOutlineColor":
+		{
+			"x": 2.6074041533249885e-22,
+			"y": 4.8344797019206189e-43,
+			"z": 1.4236772008000844e-40
+		},
+		"EVectorSettingId::FloorColor":
+		{
+			"x": 0.038204371929168701,
+			"y": 0.038204371929168701,
+			"z": 0.038204371929168701
+		},
+		"EVectorSettingId::RampColor":
+		{
+			"x": 0.038204371929168701,
+			"y": 0.038204371929168701,
+			"z": 0.038204371929168701
+		},
+		"EVectorSettingId::TeamBodyColor":
+		{
+			"x": 0,
+			"y": 0,
+			"z": 1
+		},
+		"EVectorSettingId::TeamHeadColor":
+		{
+			"x": 0,
+			"y": 0,
+			"z": 1
+		},
+		"EVectorSettingId::WallColor":
+		{
+			"x": 0.038204371929168701,
+			"y": 0.038204371929168701,
+			"z": 0.038204371929168701
+		}
+	},
+	"colorSettings":
+	{
+		"EColorSettingId::SkyColor":
+		{
+			"b": 127,
+			"g": 127,
+			"r": 127,
+			"a": 255
+		}
+	},
+	"version": 1,
+	"characterModelOverride":
+	{
+		"Cylindrical":
+		{
+			"characterModel": "None",
+			"characterSkin": "None"
+		},
+		"Cuboid":
+		{
+			"characterModel": "None",
+			"characterSkin": "None"
+		},
+		"Spheroid":
+		{
+			"characterModel": "None",
+			"characterSkin": "None"
+		}
+	},
+	"currentlySelectedBoundingBoxType": "Cuboid"
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "Name": "TrainingMode",
+
+    "NoWalking": true,
+
+    "NoTurning": false,
+
+    "SessionTimeSec": 60,
+
+    "MaxDespawnTimeSec": 5,
+
+    "MinDespawnTimeSec": 0.25,
+
+    "StepDownDespawnTimeSec": 0.5,
+
+    "StepUpDespawnTimeSec": 0.5,
+
+    "ScoreHeadShot": 0,
+
+    "ScoreBodyShot": 0
+  },
+  {
+    "Name": "ChallengeMode",
+
+    "NoWalking": true,
+
+    "NoTurning": false,
+
+    "SessionTimeSec": 60,
+
+    "MaxDespawnTimeSec": 5,
+
+    "MinDespawnTimeSec": 0.25,
+
+    "StepDownDespawnTimeSec": 0.5,
+
+    "StepUpDespawnTimeSec": 0.5,
+
+    "ScoreHeadShot": 15,
+
+    "ScoreBodyShot": 10
+  },
+  {
+    "Name": "TestMode",
+
+    "NoWalking": true,
+
+    "NoTurning": false,
+
+    "SessionTimeSec": 20,
+
+    "MaxDespawnTimeSec": 5,
+
+    "MinDespawnTimeSec": 1,
+
+    "StepDownDespawnTimeSec": 0.5,
+
+    "StepUpDespawnTimeSec": 0.5,
+
+    "ScoreHeadShot": 15,
+
+    "ScoreBodyShot": 10
+  }
+]
+

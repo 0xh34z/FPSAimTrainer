@@ -1,0 +1,67 @@
+{
+	"playlistName": "2 - Intermediate",
+	"playlistId": 8,
+	"authorSteamId": "76561198066375616",
+	"authorName": "DrUninstall",
+	"scenarioList": [
+		{
+			"scenario_name": "Thin Aiming long slow invincible",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "FuglaaXYVert Easy",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "Kindaclose Fast Strafes",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "Air Invincible 2",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "1wall2targets TE",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "Wide Wall 3 Targets",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "1w4ts 30% larger",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "Bounce 180 Reload",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "1wall5targets_pasu slow",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "voxTargetSwitch 2",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "kinTS NR Easy",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "canTS",
+			"play_Count": 2
+		},
+		{
+			"scenario_name": "Flux Valorant Reflex Flick",
+			"play_Count": 2
+		}
+	],
+	"description": "If \"1 - Basic\" feels like a breeze, this is the next step. On this playlist, the user is faced with already familiar scenarios made harder, as well as being introduced to some new concepts like faster strafes, harder verticality, etc.",
+	"hasOfflineScenarios": false,
+	"hasEdited": false,
+	"shareCode": "KovaaKsBindingAfkBunnyhop",
+	"version": 31,
+	"updated": 1682026127,
+	"isPrivate": false
+}

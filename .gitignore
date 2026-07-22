@@ -1,0 +1,20 @@
+# Regenerated automatically
+cache/
+
+# Play history / scores (can get large)
+stats/
+performances/
+
+# Downloaded scenario / workshop maps
+maps/
+
+# Game install itself (not personal config)
+Content/
+Binaries/
+Plugins/
+sounds/
+
+# Logs and screenshots (noisy, not settings)
+Saved/Logs/
+Saved/Screenshots/
+*.log
